@@ -12,6 +12,13 @@ A live version is available [here](https://drendog.github.io/Logic-Circuit-Simul
 
 ## Usage
 
+### Quick start: an AND circuit
+
+1. Open the live demo. In Edit mode, select the logic input icon (the first circle in the sidebar) and click the canvas to place it. Repeat to add a second input.
+2. Select the AND gate and place it on the canvas. Then select the logic output icon (the second circle) and place an output.
+3. Click an input's output pin, then click one of the AND gate's input pins to connect them. Repeat for the other input. Connect the AND gate's output pin to the logic output's input pin in the same way.
+4. Double-click each logic input to toggle between 0 and 1. The AND output is 1 only when both inputs are 1.
+
 ### Demo
 
 ![demo gif animation](demo.gif)
